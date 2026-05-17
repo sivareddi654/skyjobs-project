@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>My Applied Jobs</h2>
+
+{% for job in jobs %}
+<div class="card p-3 bg-dark text-white mb-3">
+    <h5>{{ job[0] }}</h5>
+    <p>{{ job[1] }}</p>
+    <p>{{ job[2] }}</p>
+</div>
+{% endfor %}
+
+{% endblock %}

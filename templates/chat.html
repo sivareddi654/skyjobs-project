@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="card p-4 bg-dark text-white">
+
+<h4>💬 Chat with {{ receiver }}</h4>
+
+<div id="chat-box" style="height:300px; overflow-y:auto; background:#1e293b; padding:10px;">
+
+{% for m in messages %}
+
+{% if m[0] == session.email %}
+<p class="text-end">
+<span class="badge bg-primary">
+{{ m[1] }} <br>
+<small>{{ m[3] }} • {{ m[2] }}</small>
+</span>
+</p>
+{% else %}
+<p class="text-start">
+<span class="badge bg-secondary">
+{{ m[1] }} <br>
+<small>{{ m[3] }}</small>
+</span>
+</p>
+{% endif %}
+
+{% endfor %}
+
+</div>
+
+<form method="POST" class="mt-2 d-flex">
+<input name="message" class="form-control me-2" required>
+<button class="btn btn-primary">Send</button>
+</form>
+
+</div>
+
+<script>
+var chatBox = document.getElementById("chat-box");
+chatBox.scrollTop = chatBox.scrollHeight;
+</script>
+
+{% endblock %}

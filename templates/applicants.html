@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Applicants</h2>
+
+{% for d in data %}
+<div class="card p-3 bg-dark text-white mb-3">
+    <p><b>Name:</b> {{ d[0] }}</p>
+    <p><b>Email:</b> {{ d[1] }}</p>
+    <p><b>Job:</b> {{ d[2] }}</p>
+</div>
+{% endfor %}
+
+{% endblock %}

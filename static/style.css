@@ -1,0 +1,29 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+}
+
+.card {
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.btn-primary {
+    background: linear-gradient(45deg, #3b82f6, #06b6d4);
+    border: none;
+}
+
+.btn-success {
+    background: linear-gradient(45deg, #22c55e, #16a34a);
+    border: none;
+}
+
+input, textarea {
+    border-radius: 10px !important;
+}
+
+.navbar {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+}

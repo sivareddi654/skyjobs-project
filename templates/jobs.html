@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2 class="text-white mb-4">💼 AI Recommended Jobs</h2>
+
+{% for job, applied, score in jobs %}
+
+<div class="card p-3 mb-3 bg-dark text-white">
+
+    <h4>{{ job[1] }}</h4>
+
+    {% if score > 60 %}
+        <span class="badge bg-success">🔥 Recommended</span>
+    {% endif %}
+
+    <p>{{ job[3] }}</p>
+
+    <p><b>Skills:</b> {{ job[2] }}</p>
+    <p><b>Company:</b> {{ job[4] }}</p>
+    <p><b>Location:</b> {{ job[5] }}</p>
+
+    <p>🎯 Match: {{ score }}%</p>
+
+    {% if applied %}
+        <button class="btn btn-success w-100">Applied</button>
+    {% else %}
+        <a href="/apply/{{ job[0] }}" class="btn btn-primary w-100">Apply</a>
+    {% endif %}
+
+</div>
+
+{% endfor %}
+
+{% endblock %}

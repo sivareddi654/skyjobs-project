@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="card p-4 bg-dark text-white">
+
+<h3>Add Job</h3>
+
+<form method="POST">
+
+<input name="title" placeholder="Job Title" class="form-control mb-2" required>
+<input name="skills" placeholder="Skills" class="form-control mb-2" required>
+
+<textarea name="description" placeholder="Description" class="form-control mb-2"></textarea>
+
+<input name="company" placeholder="Company" class="form-control mb-2">
+<input name="location" placeholder="Location" class="form-control mb-2">
+
+<button class="btn btn-primary w-100">Post Job</button>
+
+</form>
+
+</div>
+
+{% endblock %}

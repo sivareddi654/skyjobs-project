@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Admin Panel</h2>
+
+{% for job in jobs %}
+
+<div class="card p-3 mb-3 bg-dark text-white">
+
+<h4>{{ job[1] }}</h4>
+<p>{{ job[3] }}</p>
+<p>Status: {{ job[6] }}</p>
+
+<a href="/approve/{{ job[0] }}" class="btn btn-success">Approve</a>
+<a href="/reject/{{ job[0] }}" class="btn btn-danger">Reject</a>
+
+</div>
+
+{% endfor %}
+
+{% endblock %}
